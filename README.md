@@ -32,14 +32,14 @@ Smooth Performance [Better compared with Macbook Air 2019]
 - Smart Card Reader
 - Shutdown , Reboot
 - Sleep
+- Side Volume buttons (Intel Virtual Button GPIO ACPI Buttons) 
 
 # Whats not working (no Kext) 
 - Fingerprint Scanner (Synaptics)
-- Side Volume buttons (Intel Virtual Button GPIO ACPI Buttons) 
+
 
 # Issues
-- SD Card Reader sometimes not work (randomly + after sleep), same for Thunderbolt (randomly works)
-- All speakers work but sound is lower than Windows (not a big issue!, provides enough decent sound)
+- I found no issues; if you found, submit a issue
   
 # Not Tested
 - SIM Card
@@ -52,7 +52,7 @@ Use 16gb or up USB Drive to boot and install MacOS Normally [Make sure to format
 - TPM Disable
 - Secure Boot & Legacy Boot Disable
 - Intel SGX Disable
-- Integrated GPU Memory -- 128 MB
+- Integrated GPU Memory -- 64 MB
 - Fast Charge off/on 
 - Fast Boot off
 - HP Smart Card Power Savings off
@@ -63,7 +63,8 @@ Use 16gb or up USB Drive to boot and install MacOS Normally [Make sure to format
   Mojave , Catalina , Big Sur, Ventura , Sonoma , Sequioa, Tahoe
 
 # Screenshots
-  ![Screenshot 2024-10-01 at 3 51 49 AM](https://github.com/user-attachments/assets/086f8561-3989-46ab-adfb-b8f0fad9b3f6)
+  ![Uploading Screenshot 2026-12-02 at 10.53.41 PM.png…]()
+
 
 # Credits 
 
