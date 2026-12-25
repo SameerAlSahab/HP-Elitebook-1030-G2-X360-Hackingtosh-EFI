@@ -1,19 +1,21 @@
 # HP-Elitebook-1030-G2-X360-Hackingtosh-EFI
 HP Elitebook 1030 G2 X360-Hackingtosh [SUCCESS] 
-Smooth Performance [Better compared with Macbook Air 2019]
+Smooth Performance [Better compared with Macbook Air 2020]
 
 # Laptop Specs
-- Processor - Core i5-7200U 2.71GHz [Upto 3.1GHz] Dual Core/ i7-7600U / 7th gen variants 
+- Processor - Core i5-7200U / i7-7600U and relavent CPUs
 - Graphics  - Intel HD Graphics 620 
 - Screen    - 13.3" Touchscreen Wacom Display 
-- Trackpad  - AlpsAlpine V8 (All 14 gestures working)
+- Trackpad  - AlpsAlpine (All 14 gestures working)
 - Camera    - HP HD Camera & HP IR Camera
-- Speakers  - Conexact 8200 (Layout ALC 21,23)
+- Speakers  - Conexact CX8200
 - WiFi Card - Intel Wireless 8265
+- SSD       - Sandisk X400 [Default] / Samsung 970 Evo Plus [MY UPGRADE] (Both working fine)
 
 
 # Whats Working
 - Wi-Fi with Handoff , AirPlay working
+- AirDrop, iPhone Mirroring, Hotspot, SideCar
 - Bluetooth Working fine + even after sleep
 - Intel HD 620 (1536mb) upto 4096mb
 - Trackpad upto 14 finger gestures native
@@ -29,20 +31,22 @@ Smooth Performance [Better compared with Macbook Air 2019]
 - Battery & Correct Percentage
 - Keyboard with all keys working
 - Every External USB functions work fine
-- Smart Card Reader
+- Smart Card Reader (Big Smart Card Slot)
 - Shutdown , Reboot
 - Sleep
-- Side Volume buttons (Intel Virtual Button GPIO ACPI Buttons) 
+- Side Volume buttons (Intel Virtual Button GPIO ACPI Buttons)
+- Wireless f11 button light 
 
 # Whats not working (no Kext) 
 - Fingerprint Scanner (Synaptics)
+- Rotation sensor (MacOS not support auto rotation for tablets)
 
 
 # Issues
 - I found no issues; if you found, submit a issue
   
 # Not Tested
-- SIM Card
+- SIM Card (I dont have WAN card, so cant test)
   
 # How to Install
 Use Gen SMBIOS to generate UUID , SMBIOS , ROM [MacBookPro14,1] on EFI config.plist 
@@ -52,18 +56,17 @@ Use 16gb or up USB Drive to boot and install MacOS Normally [Make sure to format
 - TPM Disable
 - Secure Boot & Legacy Boot Disable
 - Intel SGX Disable
-- Integrated GPU Memory -- 64 MB
+- Integrated GPU Memory -- 64 MB or higher
 - Fast Charge off/on 
 - Fast Boot off
-- HP Smart Card Power Savings off
 - Make sure WLAN, Bluetooth & Touchscreen is on
-- Deep sleep must be on for sleep management
+- Deep sleep (optional)
   
 # MacOS Versions Tested
   Mojave , Catalina , Big Sur, Ventura , Sonoma , Sequioa, Tahoe
 
 # Screenshots
-  ![Uploading Screenshot 2026-12-02 at 10.53.41 PM.png…]()
+
 
 
 # Credits 
