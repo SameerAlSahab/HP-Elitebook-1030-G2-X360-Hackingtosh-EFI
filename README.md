@@ -8,6 +8,10 @@
 
 <br>
 
+<p> </p>
+
+<br>
+
 ![High Sierra](https://img.shields.io/badge/High_Sierra-10.13-6e7f80?style=for-the-badge&logo=apple)
 ![Mojave](https://img.shields.io/badge/Mojave-10.14-8a6d3b?style=for-the-badge&logo=apple)
 ![Catalina](https://img.shields.io/badge/Catalina-10.15-2e6f8e?style=for-the-badge&logo=apple)
@@ -51,24 +55,48 @@
 | ⚡ **Thunderbolt** | JHL6340 Thunderbolt 3 (Alpine Ridge, C-step) |
 | 🗂️ **Card reader** | Realtek RTS522A microSD |
 
+
+
+
 ## ✅ What works
 
-| Area | Features | Status |
-|:--|:--|:--:|
-| **Graphics** | HD 620 acceleration (2048 MB, up to 4096 MB), better video with VPXFixup | ✅ |
-| **External display** | HDMI 1.4, up to 144 Hz | ✅ |
-| **Power** | Turbo Boost, power management, sleep, shutdown, restart, battery percentage | ✅ |
-| **Wireless** | Wi-Fi, Bluetooth (also after sleep) | ✅ |
-| **Continuity** | Handoff, AirPlay, AirDrop, iPhone Mirroring, Hotspot, Sidecar | ✅ |
-| **Input** | Keyboard, brightness/volume keys, side volume buttons, F11 wireless light | ✅ |
-| **Touch** | Touchscreen gestures, native trackpad gestures (all 14) | ✅ |
-| **Audio** | Stereo speakers, 3.5 mm jack, microphone | ✅ |
-| **Ports** | USB, USB-C / Thunderbolt, SD card, smart card slot | ✅ |
-| **Network** | Ethernet, USB tethering | ✅ |
-| **Camera** | HD camera (IR shows up as a second camera) | ✅ |
-| **Extras** | 3D globe in Apple Maps (AdvancedMap) | ✅ |
+| Category | Feature | Details | Status |
+| --- | --- | --- | --- |
+| **Graphics** | iGPU Acceleration | Intel HD 620 (2048 MB VRAM, up to 4096 MB) | ✅ |
+| **Graphics** | Video Decoding | Enhanced video playback with VPXFixup | ✅ |
+| **Graphics** | External Display | HDMI 1.4, up to 144 Hz | ✅ |
+| **Power** | CPU Turbo Boost | Full Turbo Boost support | ✅ |
+| **Power** | Power Management | Native CPU power management | ✅ |
+| **Power** | Sleep & Wake | Sleep, shutdown, and restart | ✅ |
+| **Power** | Battery | Accurate battery percentage readout | ✅ |
+| **Wireless** | Wi-Fi | Working natively | ✅ |
+| **Wireless** | Bluetooth | Working (persists properly after sleep) | ✅ |
+| **Network** | Ethernet | Wired connection working | ✅ |
+| **Network** | USB Tethering | Working via USB | ✅ |
+| **Continuity** | Handoff | Working | ✅ |
+| **Continuity** | AirPlay | Working | ✅ |
+| **Continuity** | AirDrop | Working | ✅ |
+| **Continuity** | iPhone Mirroring | Working | ✅ |
+| **Continuity** | Instant Hotspot | Working | ✅ |
+| **Continuity** | Sidecar | Working | ✅ |
+| **Input** | Keyboard | Built-in keyboard working | ✅ |
+| **Input** | Function Keys | Brightness and volume keys | ✅ |
+| **Input** | Side Buttons | Physical side volume buttons | ✅ |
+| **Input** | LED Indicator | F11 wireless light | ✅ |
+| **Input** | Trackpad | Native gestures (all 14) | ✅ |
+| **Input** | Touchscreen | Multi-touch gestures | ✅ |
+| **Audio** | Speakers | Built-in stereo speakers | ✅ |
+| **Audio** | Aux / Headphone Jack | 3.5 mm audio jack | ✅ |
+| **Audio** | Microphone | Built-in mic | ✅ |
+| **Ports** | USB-A | Standard USB ports | ✅ |
+| **Ports** | USB-C / Thunderbolt | Data and Thunderbolt support | ✅ |
+| **Ports** | SD Card Reader | Working | ✅ |
+| **Ports** | Smart Card Slot | Working | ✅ |
+| **Camera** | HD Camera | Built-in webcam (IR shows up as a second camera) | ✅ |
+| **Extras** | Apple Maps 3D | 3D globe in Apple Maps (AdvancedMap) | ✅ |
 
-### ❌ What doesn't
+
+### ❌ What doesn't (macOS Limitations)
 
 | Feature | Why |
 |:--|:--|
