@@ -1,10 +1,10 @@
 <div align="center">
 
-# 💻 HP EliteBook x360 1030 G2 — Hackintosh EFI
+# HP EliteBook x360 1030 G2 (Hackintosh)
 
-**OpenCore EFI for macOS High Sierra through Tahoe**
+**OpenCore EFI for macOS High Sierra to Tahoe**
 
-<img src="Resources/Device/hpelitebook1030g2.png" alt="HP EliteBook x360 1030 G2" width="520">
+<img src="Resources/Device/hpelitebook1030g2.png" alt="HP EliteBook x360 1030 G2" width="320">
 
 <br>
 
@@ -22,7 +22,7 @@
 ![Bootloader](https://img.shields.io/badge/Bootloader-OpenCore-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-Apache_2.0-lightgrey?style=flat-square)
 
-*Smooth in daily use. For me it feels better than a 2020 MacBook Air.*
+*Smooth in daily basic usage. Better than an actual 2020 MacBook Air.*
 
 [Specs](#-specs) • [Status](#-what-works) • [BIOS](#%EF%B8%8F-bios-settings) • [Install](#-installation) • [Tweaks](#-post-install) • [Screenshots](#-screenshots) • [Credits](#-credits)
 
@@ -42,11 +42,11 @@
 |:--|:--|
 | 🧠 **CPU** | Intel Core i5-7200U / i7-7600U and related |
 | 🎨 **Graphics** | Intel HD Graphics 620 |
-| 🖥️ **Display** | 13.3" Wacom touchscreen |
-| 🖱️ **Trackpad** | AlpsAlpine |
+| 🖥️ **Display** | 13.3" WACOM touchscreen IPS Display |
+| 🖱️ **Trackpad** | AlpsAlpine Mulitouch Trackpad |
 | 📷 **Camera** | HP HD Camera + HP IR Camera |
 | 🔊 **Audio** | Conexant CX8200 |
-| 📶 **Wi-Fi / BT** | Intel Wireless 8265 / 8275 |
+| 📶 **Wi-Fi / BT** | Intel Wireless AC 8265 / 8275 |
 | 💾 **SSD** | SanDisk X400 (stock), Samsung 970 EVO Plus (my upgrade) |
 | ⚡ **Thunderbolt** | JHL6340 Thunderbolt 3 (Alpine Ridge, C-step) |
 | 🗂️ **Card reader** | Realtek RTS522A microSD |
@@ -93,24 +93,20 @@
 - [ ] **Fast Charge**: Either setting is fine
 - [ ] **Deep Sleep**: Optional
 
-## 🚀 Installation
+## Installation
 
-```mermaid
-flowchart LR
-    A[BIOS setup] --> B[Make USB] --> C[Generate SMBIOS] --> D[Install macOS] --> E[Copy EFI to SSD]
-```
 
-### 1. 📥 Get the EFI
+### 1. Get the EFI
 
 ```bash
 git clone https://github.com/SameerAlSahab/HP-Elitebook-1030-G2-X360-Hackingtosh-EFI
 ```
 
-### 2. 💽 Make the USB installer
+### 2. Make the USB installer
 
 Use a **16 GB or larger** drive. Create a macOS installer using the [Dortania guide](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/), then copy the `EFI` folder to the USB's EFI partition.
 
-### 3. 🔑 Generate your SMBIOS
+### 3. Generate your SMBIOS
 
 | macOS version | SMBIOS model |
 |:--|:--|
@@ -227,11 +223,11 @@ reg add "HKLM\System\CurrentControlSet\Control\TimeZoneInformation" /v RealTimeI
 </details>
 
 <details>
-<summary><b>👆 Tap to click and scroll direction</b></summary>
+<summary><b>👆 Tap to click and scroll direction (optional)</b></summary>
 
 <br>
 
-Coming from Windows or Linux? Go to **System Settings (or Preferences) → Trackpad** to enable **Tap to click** and change **Natural scrolling**.
+Used to Windows or Linux? By default, MacOS uses hard press inside trackpad to tap. Go to **System Settings (or Preferences) → Trackpad** to enable **Tap to click** and change **Natural scrolling**.
 
 </details>
 
@@ -318,6 +314,6 @@ I haven't found any. If you do, [open an issue](https://github.com/SameerAlSahab
 
 ⭐ **Star the repo if it helped you!**
 
-<sub>HP EliteBook 1030 G2 Hackintosh EFI • HP EliteBook x360 1030 G2 macOS</sub>
+
 
 </div>
