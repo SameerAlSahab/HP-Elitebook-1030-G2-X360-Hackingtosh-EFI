@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>BuildMachineOSBuild</key>
-	<string>20G224</string>
+	<string>25G342</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleExecutable</key>
@@ -27,19 +27,19 @@
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>13A233</string>
+	<string>25F70</string>
 	<key>DTPlatformName</key>
 	<string>macosx</string>
 	<key>DTPlatformVersion</key>
-	<string>11.3</string>
+	<string>26.5</string>
 	<key>DTSDKBuild</key>
-	<string>20E214</string>
+	<string>25F70</string>
 	<key>DTSDKName</key>
-	<string>macosx11.3</string>
+	<string>macosx26.5</string>
 	<key>DTXcode</key>
-	<string>1300</string>
+	<string>2660</string>
 	<key>DTXcodeBuild</key>
-	<string>13A233</string>
+	<string>17F113</string>
 	<key>IOKitPersonalities</key>
 	<dict>
 		<key>AlpsHIDEventDriver</key>
@@ -61,16 +61,30 @@
 					<integer>65281</integer>
 				</dict>
 			</array>
+			<key>EdgeRejectSidePercent</key>
+			<integer>4</integer>
+			<key>EdgeRejectTopPercent</key>
+			<integer>4</integer>
+			<key>ForcePressureThreshold</key>
+			<integer>90</integer>
+			<key>ForceTouchMode</key>
+			<integer>0</integer>
 			<key>IOClass</key>
 			<string>AlpsHIDEventDriver</string>
 			<key>IOProbeScore</key>
 			<integer>400</integer>
 			<key>IOProviderClass</key>
 			<string>IOHIDInterface</string>
+			<key>LogPressure</key>
+			<false/>
+			<key>PalmPressureThreshold</key>
+			<integer>0</integer>
 			<key>QuietTimeAfterTyping</key>
 			<integer>500</integer>
 			<key>RM,deliverNotifications</key>
 			<true/>
+			<key>TrackpointDivisor</key>
+			<integer>4</integer>
 		</dict>
 	</dict>
 	<key>LSMinimumSystemVersion</key>

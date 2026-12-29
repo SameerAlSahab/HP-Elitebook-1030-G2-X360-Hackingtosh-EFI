@@ -3,9 +3,22 @@
 <plist version="1.0">
 <dict>
 	<key>files</key>
-	<dict/>
+	<dict>
+		<key>Resources/VirtualSMC-LICENSE.txt</key>
+		<data>
+		ymOVroaloD/xd8PbMgyZn2iiHbI=
+		</data>
+	</dict>
 	<key>files2</key>
-	<dict/>
+	<dict>
+		<key>Resources/VirtualSMC-LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			frJ55tQJMf7v6bAz4oIM/PbQsDE+FWTiZVM/UizyMIw=
+			</data>
+		</dict>
+	</dict>
 	<key>rules</key>
 	<dict>
 		<key>^Resources/</key>

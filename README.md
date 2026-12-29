@@ -81,11 +81,12 @@
 | **Continuity** | Sidecar | Working | ✅ |
 | **Input** | Keyboard | Built-in keyboard working | ✅ |
 | **Input** | Function Keys | Brightness and volume keys | ✅ |
+volume mute key led indicator, mic mute toggle with indicator light working
 | **Input** | Side Buttons | Physical side volume buttons | ✅ |
 | **Input** | LED Indicator | F11 wireless light | ✅ |
 | **Input** | Trackpad | Native gestures (all 14) | ✅ |
 | **Input** | Touchscreen | Multi-touch gestures | ✅ |
-| **Audio** | Speakers | Built-in stereo speakers | ✅ |
+| **Audio** | Speakers | Built-in stereo speakers 4/4 Work | ✅ |
 | **Audio** | Aux / Headphone Jack | 3.5 mm audio jack | ✅ |
 | **Audio** | Microphone | Built-in mic | ✅ |
 | **Ports** | USB-A | Standard USB ports | ✅ |
@@ -94,6 +95,9 @@
 | **Ports** | Smart Card Slot | Working | ✅ |
 | **Camera** | HD Camera | Built-in webcam (IR shows up as a second camera) | ✅ |
 | **Extras** | Apple Maps 3D | 3D globe in Apple Maps (AdvancedMap) | ✅ |
+# add ir works and auto rotation too
+# add hp mac helper installation
+# ADD THUNDERBOLT HOTPLUG WORKS
 
 
 ### ❌ What doesn't (macOS Limitations)
@@ -101,8 +105,8 @@
 | Feature | Why |
 |:--|:--|
 | Fingerprint scanner (Synaptics) | No macOS driver |
-| Auto-rotation | macOS has no tablet rotation support |
-| IR face unlock | macOS has no support. The IR camera is just an extra camera, and you can disable it |
+| Auto-rotation | macOS has no tablet rotation support | # add strikethrough 
+| IR face unlock | macOS has no support. The IR camera is just an extra camera, and you can disable it | # add strike through
 
 **🧪 Not tested:** SIM / WWAN (I don't have a card).
 
@@ -178,6 +182,8 @@ Use a **16 GB or larger** drive. Create a macOS installer using the [Dortania gu
 <br>
 
 The EFI uses my slimmed, custom AirportItlwm builds for the 8265/8275, with no root patches needed. To use `itlwm` instead:
+this efi uses my slimmmed. modded applealc for volme bost and 4/4 speaker mount with lmic mute anda vlume mute indicatror
+do not change them.
 
 1. In `config.plist → Kernel → Add`, disable **all** `AirportItlwm_*` entries.
 2. Enable `itlwm.kext`.
@@ -248,6 +254,7 @@ Run in Command Prompt **as Administrator**, then sync the time in Windows settin
 reg add "HKLM\System\CurrentControlSet\Control\TimeZoneInformation" /v RealTimeIsUniversal /d 1 /t REG_DWORD /f
 ```
 
+# add this laptop dont have a ALS sensor, so use the hp app it uses camera to measure lght and apply brigthenss acurately and smoothly by turning on diy auto brigtness
 </details>
 
 <details>
