@@ -1,16 +1,12 @@
 <div align="center">
 
-# HP EliteBook x360 1030 G2 (Hackintosh)
+# HP EliteBook x360 1030 G2 Hackintosh
 
-**OpenCore EFI for macOS High Sierra to Tahoe**
+### OpenCore EFI for macOS High Sierra 10.13 to Tahoe 26
 
-<img src="Resources/Device/hpelitebook1030g2.png" alt="HP EliteBook x360 1030 G2" width="320">
+Turn a 13.3" HP 2-in-1 laptop into a full stable touchscreen Mac, with auto-rotation, face unlock, Thunderbolt 3 hotplug, Intel Wi-Fi and Bluetooth and everything works!!
 
-<br>
-
-<p> </p>
-
-<br>
+<img src="Resources/Device/hpelitebook1030g2.png" alt="HP EliteBook x360 1030 G2 convertible laptop running Hackintosh macOS" width="380">
 
 ![High Sierra](https://img.shields.io/badge/High_Sierra-10.13-6e7f80?style=for-the-badge&logo=apple)
 ![Mojave](https://img.shields.io/badge/Mojave-10.14-8a6d3b?style=for-the-badge&logo=apple)
@@ -28,7 +24,7 @@
 
 *Smooth in daily basic usage. Better than an actual 2020 MacBook Air.*
 
-[Specs](#-specs) • [Status](#-what-works) • [BIOS](#%EF%B8%8F-bios-settings) • [Install](#-installation) • [Tweaks](#-post-install) • [Screenshots](#-screenshots) • [Credits](#-credits)
+[Specs](#-specs) • [Status](#-what-works) • [BIOS](#%EF%B8%8F-bios-settings) • [Install](#-installation) • [Tweaks](#-post-install) • [HP-MacHelper](#-hp-machelper) • [Screenshots](#-screenshots) • [Credits](#-credits)
 
 </div>
 
@@ -38,7 +34,7 @@
 > **Back up your data first.** Installing macOS can erase your drive. You use this EFI at your own risk.
 
 > [!IMPORTANT]
-> The `config.plist` ships with **placeholder serials**. Generate your own [SMBIOS](#3--generate-your-smbios) before booting.
+> **Replace the serial numbers in `config.plist`.** Generate your own [SMBIOS](#3-generate-your-smbios) before booting.
 
 ## 🔧 Specs
 
@@ -47,7 +43,7 @@
 | 🧠 **CPU** | Intel Core i5-7200U / i7-7600U and related |
 | 🎨 **Graphics** | Intel HD Graphics 620 |
 | 🖥️ **Display** | 13.3" WACOM touchscreen IPS Display |
-| 🖱️ **Trackpad** | AlpsAlpine Mulitouch Trackpad |
+| 🖱️ **Trackpad** | AlpsAlpine Multitouch Trackpad |
 | 📷 **Camera** | HP HD Camera + HP IR Camera |
 | 🔊 **Audio** | Conexant CX8200 |
 | 📶 **Wi-Fi / BT** | Intel Wireless AC 8265 / 8275 |
@@ -61,54 +57,91 @@
 ## ✅ What works
 
 | Category | Feature | Details | Status |
-| --- | --- | --- | --- |
-| **Graphics** | iGPU Acceleration | Intel HD 620 (2048 MB VRAM, up to 4096 MB) | ✅ |
-| **Graphics** | Video Decoding | Enhanced video playback with VPXFixup | ✅ |
-| **Graphics** | External Display | HDMI 1.4, up to 144 Hz | ✅ |
+|:--|:--|:--|:--:|
+| **Graphics** | iGPU acceleration | Intel HD 620 (2048 MB VRAM, up to 4096 MB) | ✅ |
+| **Graphics** | Video decoding | Enhanced playback with VPXFixup | ✅ |
+| **Graphics** | External display | HDMI 1.4, up to 144 Hz | ✅ |
 | **Power** | CPU Turbo Boost | Full Turbo Boost support | ✅ |
-| **Power** | Power Management | Native CPU power management | ✅ |
-| **Power** | Sleep & Wake | Sleep, shutdown, and restart | ✅ |
-| **Power** | Battery | Accurate battery percentage readout | ✅ |
-| **Wireless** | Wi-Fi | Working natively | ✅ |
-| **Wireless** | Bluetooth | Working (persists properly after sleep) | ✅ |
-| **Network** | Ethernet | Wired connection working | ✅ |
-| **Network** | USB Tethering | Working via USB | ✅ |
-| **Continuity** | Handoff | Working | ✅ |
-| **Continuity** | AirPlay | Working | ✅ |
-| **Continuity** | AirDrop | Working | ✅ |
-| **Continuity** | iPhone Mirroring | Working | ✅ |
-| **Continuity** | Instant Hotspot | Working | ✅ |
-| **Continuity** | Sidecar | Working | ✅ |
-| **Input** | Keyboard | Built-in keyboard working | ✅ |
-| **Input** | Function Keys | Brightness and volume keys | ✅ |
-volume mute key led indicator, mic mute toggle with indicator light working
-| **Input** | Side Buttons | Physical side volume buttons | ✅ |
-| **Input** | LED Indicator | F11 wireless light | ✅ |
+| **Power** | Power management | Native CPU power management | ✅ |
+| **Power** | Sleep and wake | Sleep, shutdown and restart | ✅ |
+| **Power** | Battery | Accurate battery percentage | ✅ |
+| **Wireless** | Wi-Fi | Native menu (AirportItlwm) | ✅ |
+| **Wireless** | Bluetooth | Persists properly after sleep | ✅ |
+| **Network** | Ethernet | Wired connection | ✅ |
+| **Network** | USB tethering | Via USB | ✅ |
+| **Continuity** | Handoff, AirPlay, AirDrop | Working | ✅ |
+| **Continuity** | iPhone Mirroring, Instant Hotspot, Sidecar | Working | ✅ |
+| **Input** | Keyboard | Built-in keyboard | ✅ |
+| **Input** | Function keys | Brightness and volume | ✅ |
+| **Input** | Mute LEDs | Volume mute light, mic mute toggle with light ([HP-MacHelper](#-hp-machelper)) | ✅ |
+| **Input** | Side buttons | Physical volume buttons | ✅ |
+| **Input** | Wireless LED | F11 wireless light | ✅ |
 | **Input** | Trackpad | Native gestures (all 14) | ✅ |
 | **Input** | Touchscreen | Multi-touch gestures | ✅ |
-| **Audio** | Speakers | Built-in stereo speakers 4/4 Work | ✅ |
-| **Audio** | Aux / Headphone Jack | 3.5 mm audio jack | ✅ |
+| **Audio** | Speakers | All 4 of 4 speakers, with volume boost | ✅ |
+| **Audio** | Headphone jack | 3.5 mm | ✅ |
 | **Audio** | Microphone | Built-in mic | ✅ |
 | **Ports** | USB-A | Standard USB ports | ✅ |
-| **Ports** | USB-C / Thunderbolt | Data and Thunderbolt support | ✅ |
-| **Ports** | SD Card Reader | Working | ✅ |
-| **Ports** | Smart Card Slot | Working | ✅ |
-| **Camera** | HD Camera | Built-in webcam (IR shows up as a second camera) | ✅ |
-| **Extras** | Apple Maps 3D | 3D globe in Apple Maps (AdvancedMap) | ✅ |
-# add ir works and auto rotation too
-# add hp mac helper installation
-# ADD THUNDERBOLT HOTPLUG WORKS
+| **Ports** | USB-C / Thunderbolt 3 | Data and [hotplug](#-thunderbolt-3-hotplug) | ✅ |
+| **Ports** | SD card reader | microSD | ✅ |
+| **Ports** | Smart card slot | Working | ✅ |
+| **Camera** | HD camera | Built-in webcam (IR shows as a second camera) | ✅ |
+| **2-in-1** | Auto-rotation | Smooth rotate and rotation lock (macOS 13 and 26) | ✅ |
+| **Security** | IR face unlock | Through HP-MacHelper (macOS 13+) | ✅ |
+| **Extras** | Apple Maps 3D | 3D globe (AdvancedMap) | ✅ |
 
-
-### ❌ What doesn't (macOS Limitations)
+### ❌ What doesn't
 
 | Feature | Why |
 |:--|:--|
 | Fingerprint scanner (Synaptics) | No macOS driver |
-| Auto-rotation | macOS has no tablet rotation support | # add strikethrough 
-| IR face unlock | macOS has no support. The IR camera is just an extra camera, and you can disable it | # add strike through
+| ~~Auto-rotation~~ | Now works with [HP-MacHelper](#-hp-machelper) |
+| ~~IR face unlock~~ | Now works with [HP-MacHelper](#-hp-machelper) |
 
 **🧪 Not tested:** SIM / WWAN (I don't have a card).
+
+## 🧩 HP-MacHelper
+
+My companion menu bar app, [**HP-MacHelper**](https://github.com/SameerAlSahab/HP-MacHelper), brings the 2-in-1 features to macOS.
+
+<div align="center">
+<img src="Resources/HP-App/app1.png" alt="HP-MacHelper menu: auto-rotate, rotation lock, mic mute and HP speaker power" width="330"> <img src="Resources/HP-App/app2.png" alt="HP-MacHelper settings: DIY auto brightness, mic mute shortcut and HP Face Unlock" width="330">
+</div>
+
+| Feature | What it does |
+|:--|:--|
+| 🔄 **Auto-rotate** | Rotates the screen with the laptop, with rotation lock |
+| 💡 **DIY Auto Brightness** | This laptop has no ALS sensor, so the camera measures the light and adjusts brightness smoothly |
+| 🎙️ **Mic mute** | Menu item or custom shortcut, with indicator light |
+| 🔊 **HP Speaker Power** | Applies the amp settings from HP's Windows preset (off by default) |
+| 🙂 **Face Unlock** | Unlocks with the IR camera |
+
+### Install
+
+1. Get the latest build from the [HP-MacHelper repository](https://github.com/SameerAlSahab/HP-MacHelper): open **Actions**, pick the newest successful **Build** run and download the `HP-MacHelper` artifact (GitHub sign-in required).
+2. Unzip it, open `HP-MacHelper.dmg` and drag the app to **Applications**.
+3. Launch it, then enable **Start at Login**.
+4. For auto brightness, open **Settings**, tick **DIY Auto Brightness** and choose **HP HD Camera**.
+
+The EFI already includes `IntelISH.kext` and the `alcverbs=1` boot argument the app relies on.
+
+> [!WARNING]
+> **Face Unlock is a convenience, not Apple's Face ID.** It saves your login password in the Keychain and types it at the lock screen when it recognises your face. It needs Accessibility permission. Leave it off if the laptop holds sensitive data.
+>
+> `alcverbs=1` also lets any local program send commands to the audio codec.
+
+<div align="center">
+<img src="Resources/HP-App/smooth_rotate.png" alt="macOS rotated to portrait mode on HP EliteBook x360 1030 G2 Hackintosh" width="300">
+<br><em>Portrait mode on macOS</em>
+</div>
+
+## ⚡ Thunderbolt 3 hotplug
+
+The JHL6340 controller is brought up by `SSDT-TB3HP`, and macOS lists the bus at up to 40 Gb/s. The SSDT is still marked experimental in its source.
+
+<div align="center">
+<img src="Resources/thunderbolt/thunderbolt-hotplug.png" alt="macOS System Information showing the Thunderbolt 3 bus at up to 40 Gb/s on a Hackintosh laptop" width="600">
+</div>
 
 ## ⚙️ BIOS settings
 
@@ -125,7 +158,7 @@ volume mute key led indicator, mic mute toggle with indicator light working
 - [ ] **Fast Charge**: Either setting is fine
 - [ ] **Deep Sleep**: Optional
 
-## Installation
+## 📦 Installation
 
 
 ### 1. Get the EFI
@@ -164,7 +197,7 @@ Use a **16 GB or larger** drive. Create a macOS installer using the [Dortania gu
 > [!WARNING]
 > iMessage, FaceTime and other Apple services depend on a unique, unused serial. Never share yours or copy someone else's.
 
-### 4. 🍎 Install
+### 4. Install macOS
 
 - [ ] Boot from the USB (press **F9** at startup)
 - [ ] In Disk Utility, format the target as **APFS** with **GUID Partition Map**
@@ -176,14 +209,15 @@ Use a **16 GB or larger** drive. Create a macOS installer using the [Dortania gu
 > [!NOTE]
 > Audio, Wi-Fi, Bluetooth and the iGPU work out of the box in every MacOS. **OCLP is not needed even in Tahoe**, except that **Tahoe may need it for iServices**.
 
+> [!IMPORTANT]
+> **Do not swap the audio kexts.** This EFI uses my slimmed, modded AppleALC for volume boost, 4/4 speakers and the mic and volume mute indicators.
+
 <details>
 <summary><b>📶 Switch to itlwm + HeliPort (optional)</b></summary>
 
 <br>
 
 The EFI uses my slimmed, custom AirportItlwm builds for the 8265/8275, with no root patches needed. To use `itlwm` instead:
-this efi uses my slimmmed. modded applealc for volme bost and 4/4 speaker mount with lmic mute anda vlume mute indicatror
-do not change them.
 
 1. In `config.plist → Kernel → Add`, disable **all** `AirportItlwm_*` entries.
 2. Enable `itlwm.kext`.
@@ -254,7 +288,6 @@ Run in Command Prompt **as Administrator**, then sync the time in Windows settin
 reg add "HKLM\System\CurrentControlSet\Control\TimeZoneInformation" /v RealTimeIsUniversal /d 1 /t REG_DWORD /f
 ```
 
-# add this laptop dont have a ALS sensor, so use the hp app it uses camera to measure lght and apply brigthenss acurately and smoothly by turning on diy auto brigtness
 </details>
 
 <details>
@@ -262,7 +295,7 @@ reg add "HKLM\System\CurrentControlSet\Control\TimeZoneInformation" /v RealTimeI
 
 <br>
 
-Used to Windows or Linux? By default, MacOS uses hard press inside trackpad to tap. Go to **System Settings (or Preferences) → Trackpad** to enable **Tap to click** and change **Natural scrolling**.
+Used to Windows or Linux? By default, MacOS needs a hard press on the trackpad to click. Go to **System Settings (or Preferences) → Trackpad** to enable **Tap to click** and change **Natural scrolling**.
 
 </details>
 
@@ -315,6 +348,8 @@ I haven't found any. If you do, [open an issue](https://github.com/SameerAlSahab
 | Developer | Contribution |
 |:--|:--|
 | [**Apple**](https://www.apple.com) | macOS |
+| [**yjmd2222**](https://github.com/yjmd2222/IntelISH) · Zhen-zen | IntelISH and YogaSMC rotation code (basis of HP-MacHelper) |
+| **Glance** | Face unlock animations and models |
 | [**Acidanthera**](https://github.com/acidanthera) | [OpenCore](https://github.com/acidanthera/OpenCorePkg), [Lilu](https://github.com/acidanthera/Lilu), [VirtualSMC](https://github.com/acidanthera/VirtualSMC), [WhateverGreen](https://github.com/acidanthera/WhateverGreen), [AppleALC](https://github.com/acidanthera/AppleALC), [VoodooPS2](https://github.com/acidanthera/VoodooPS2), [VoodooInput](https://github.com/acidanthera/VoodooInput), [BrightnessKeys](https://github.com/acidanthera/BrightnessKeys), [CPUFriend](https://github.com/acidanthera/CPUFriend), [CpuTscSync](https://github.com/acidanthera/CpuTscSync), [FeatureUnlock](https://github.com/acidanthera/FeatureUnlock), [HibernationFixup](https://github.com/acidanthera/HibernationFixup), [IntelMausi](https://github.com/acidanthera/IntelMausi), [NVMeFix](https://github.com/acidanthera/NVMeFix), [RestrictEvents](https://github.com/acidanthera/RestrictEvents), [RTCMemoryFixup](https://github.com/acidanthera/RTCMemoryFixup), [OcBinaryData](https://github.com/acidanthera/OcBinaryData) |
 | [**OpenIntelWireless**](https://github.com/OpenIntelWireless) · zxystd | [itlwm](https://github.com/OpenIntelWireless/itlwm), [IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware), [HeliPort](https://github.com/OpenIntelWireless/HeliPort) |
 | [**retropineaple**](https://github.com/retropineaple/ForbiddenItlwm) | ForbiddenItlwm |
@@ -335,20 +370,15 @@ I haven't found any. If you do, [open an issue](https://github.com/SameerAlSahab
 | [**CorpNewt**](https://github.com/corpnewt) · [**benbaker76**](https://github.com/benbaker76/Hackintool) | GenSMBIOS, USBMap, ProperTree, Hackintool |
  
 …and every other developer building for the Hackintosh community.
- 
+
 ---
- 
+
 <div align="center">
-
-
----
 
 ### Maintained by [Sameer Al Sahab](https://github.com/SameerAlSahab) 🇧🇩
 
-<div align="center">
-
 ⭐ **Star the repo if it helped you!**
 
-
+<sub>HP EliteBook x360 1030 G2 Hackintosh · OpenCore EFI · macOS Tahoe, Sequoia, Sonoma, Ventura · Intel Kaby Lake HD 620 · 2-in-1 touchscreen laptop Hackintosh</sub>
 
 </div>
